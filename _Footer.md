@@ -10,7 +10,7 @@
 
 ### the lesser gods/demi gods will store the genes of the gods, so for example if a fire god had a kingdom most people will have the fire god gene, if they went to another kingdom and had children with people from an earth god kingdom, their child will have the earth god AND fire god gene, you can see which genes a child has with the InspectGodTraitsButton
 ![image](https://github.com/user-attachments/assets/019771cd-4082-4618-a687-2b0bd9b34ebd)
-### these genes are used to inherit which stats / abilities the child inherits
+### these genes are used to determine which stats / abilities the child inherits
 
 ### whenever this god has a child, there is a chance multiplier that is affected by his parents
 
