@@ -36,5 +36,5 @@
 
 ### FYI, if a child didnt inherit a stat / abilty, his child could still inherit them
 # Some Information
-### weak gods, like the god of light, need to have a higher inheritence chance so that their children will stand a chance other children
+### weak gods, like the god of light, need to have a higher inheritence chance so that their children will stand a chance against other children
 ### the god of fire is strong, but this is because of his staff, and lesser gods / demi gods cannot have god weapons, so he should have a high inheritance chance
