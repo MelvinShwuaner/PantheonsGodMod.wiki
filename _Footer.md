@@ -38,3 +38,5 @@
 # Some Information
 ### weak gods, like the god of light, need to have a higher inheritence chance so that their children will stand a chance against other children
 ### the god of fire is strong, but this is because of his staff, and lesser gods / demi gods cannot have god weapons, so he should have a high inheritance chance
+
+### The god of love is a very unique god, because his strength comes from helping his allies, and not from damage, if he has many children together in an army, they can become the strongest army in your world, due to them healing each other and giving each other shields
