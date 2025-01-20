@@ -1,4 +1,4 @@
-every god has a custom inheritence chance, which you can control in their window (this is saved between sessions)
+### every god has a custom inheritence chance, which you can control in their window (this is saved between sessions)
 ![image](https://github.com/user-attachments/assets/db7b409f-c98c-4a92-970f-5df8f471e0b7)
 
 # Basics
