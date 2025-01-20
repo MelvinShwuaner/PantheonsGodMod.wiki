@@ -15,7 +15,7 @@
 ### whenever this god has a child, there is a chance multiplier that is affected by his parents
 
 ### -the chance multiplier is 0.5 by default
-for each parent of the child who is a god, the chance multiplier will increase by 0.5
+### for each parent of the child who is a god, the chance multiplier will increase by 0.5
 
 ### the chance multiplier will increase by 0.25 for each parent who is a lesser god
 
