@@ -19,4 +19,4 @@
 
 ### so for example, if a god and a demi god had a child, the chance multiplier will be 0.5+0.5+0.125 = 1.125
 
-## Inheritence of stats
+# Inheritence of stats
