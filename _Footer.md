@@ -12,7 +12,7 @@
 ![image](https://github.com/user-attachments/assets/019771cd-4082-4618-a687-2b0bd9b34ebd)
 ### these genes are used to determine which stats / abilities the child inherits
 
-### whenever this god has a child, there is a chance multiplier that is affected by his parents
+### whenever a child is made, there is a chance multiplier that is affected by his parents
 
 ### -the chance multiplier is 0.5 by default
 ### for each parent of the child who is a god, the chance multiplier will increase by 0.5
