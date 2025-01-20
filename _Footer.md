@@ -26,7 +26,7 @@ for each parent of the child who is a god, the chance multiplier will increase b
 # Inheritence of stats
 
 ### whenever a child is made (lesser god or demi god) they get all of the stats and ablities from the god genes of their parents
-so for example, if their parent had the god of war gene, they could inherit alot of damage, if their parent was the god of knowledge, they could inherit alot of intelligence
+### so for example, if their parent had the god of war gene, they could inherit alot of damage, if their parent was the god of knowledge, they could inherit alot of intelligence
 
 ### ofcourse, the child will not inherit every stat, in order to inherit the stat, the game will pick a random number between 0 - 100, and if this number is bigger then the god's inheritence chance multiplied by the chance mult, then they will inherit this stat, this is the same for abilties
 
