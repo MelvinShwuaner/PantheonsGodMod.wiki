@@ -30,6 +30,10 @@
 
 ### ofcourse, the child will not inherit every stat, in order to inherit the stat, the game will pick a random number between 0 - 100, and if this number is bigger then the god's inheritence chance multiplied by the chance mult, then they will inherit this stat, this is the same for abilties
 
+### Demi gods will only inherit stats, while lesser gods will inherit abilities, you can see the stats inherited by looking at the trait, and you can see which abilities where inherited by using the inspectablities button
+![image](https://github.com/user-attachments/assets/e85e0edb-dae0-47fc-8c2f-e6d11d12c6df)
+
+
 ### FYI, if a child didnt inherit a stat / abilty, his child could still inherit them
 # Some Information
 ### weak gods, like the god of light, need to have a higher inheritence chance so that their children will stand a chance other children
