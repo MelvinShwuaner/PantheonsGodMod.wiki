@@ -2,7 +2,7 @@
 ![image](https://github.com/user-attachments/assets/db7b409f-c98c-4a92-970f-5df8f471e0b7)
 
 # Basics
-### if a god has a child, the child will become a demigod if the god had him with a mortal, and will become a lessergod if the god had it with another god
+### if a god has a child, the child will become a demigod if the god had him with a mortal, and will become a lessergod if the god had it with another god or he had a clan
 
 ### if a lessergod had a child, the child will be a demigod unless the other parent was a lessergod OR that lessergod was apart of a god's clan
 
